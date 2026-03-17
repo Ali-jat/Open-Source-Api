@@ -1,0 +1,4 @@
+asyncio-compat>=0.1.0
+dataclasses-json>=0.6.0
+typing-extensions>=4.0.0
+uuid6>=2024.1.12
